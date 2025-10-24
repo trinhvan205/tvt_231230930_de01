@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvtcomputers\\tvtcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvtcomputers\\tvtcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvtcomputers\\tvtdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvtcomputers\\tvtdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvtcomputers\\tvtdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvtcomputers\\tvtdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvtcomputers\\tvtindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvtcomputers\\tvtindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvtcomputers\\tvtedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvtcomputers\\tvtedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\shared\\_tvtlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\shared\\_tvtlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvthome\\tvtcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvthome\\tvtcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\controllers\\tvthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\controllers\\tvthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\models\\tvtcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\models\\tvtcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\models\\tvt_231230930_de01context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\models\\tvt_231230930_de01context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\controllers\\tvtcomputerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\controllers\\tvtcomputerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvthome\\tvtindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvthome\\tvtindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\tvthome\\tvtprivacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\tvthome\\tvtprivacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|c:\\users\\1\\onedrive\\desktop\\ltw_cntt1-k64\\tvt_231230930_de01\\tvt_231230930_de01\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3D488EE-EE20-4FBC-A6DA-3C0D89D370A7}|tvt_231230930_de01\\tvt_231230930_de01.csproj|solutionrelative:tvt_231230930_de01\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 250,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TvtIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtIndex.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtComputers\\TvtIndex.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtIndex.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtComputers\\TvtIndex.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:43:19.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TvtDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtDetails.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtComputers\\TvtDetails.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtDetails.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtComputers\\TvtDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:45:37.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TvtDelete.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtDelete.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtComputers\\TvtDelete.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtDelete.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtComputers\\TvtDelete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:45:58.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TvtCreate.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtCreate.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtComputers\\TvtCreate.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtCreate.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtComputers\\TvtCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:45:00.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TvtEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtEdit.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtComputers\\TvtEdit.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtComputers\\TvtEdit.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtComputers\\TvtEdit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:45:23.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_tvtLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\_tvtLayout.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\Shared\\_tvtLayout.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\_tvtLayout.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\Shared\\_tvtLayout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:53:43.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TvtContact.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtContact.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtHome\\TvtContact.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtContact.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtHome\\TvtContact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:59:26.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TvtComputer.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\TvtComputer.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Models\\TvtComputer.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\TvtComputer.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Models\\TvtComputer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA3wBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:40:06.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tvt_231230930_de01Context.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\Tvt_231230930_de01Context.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Models\\Tvt_231230930_de01Context.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\Tvt_231230930_de01Context.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Models\\Tvt_231230930_de01Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:15:24.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TvtHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Controllers\\TvtHomeController.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Controllers\\TvtHomeController.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Controllers\\TvtHomeController.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Controllers\\TvtHomeController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:49:33.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:30:37.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TvtComputersController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Controllers\\TvtComputersController.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Controllers\\TvtComputersController.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Controllers\\TvtComputersController.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Controllers\\TvtComputersController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:39:27.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\appsettings.json",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\appsettings.json",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\appsettings.json",
+              "RelativeToolTip": "tvt_231230930_de01\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T00:53:49.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Program.cs",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Program.cs",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Program.cs",
+              "RelativeToolTip": "tvt_231230930_de01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:52:42.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TvtIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtIndex.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtHome\\TvtIndex.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtIndex.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtHome\\TvtIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:54:14.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:54:21.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:54:20.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:30:34.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TvtPrivacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtPrivacy.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\TvtHome\\TvtPrivacy.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\TvtHome\\TvtPrivacy.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\TvtHome\\TvtPrivacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:55:12.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "tvt_231230930_de01\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\1\\OneDrive\\Desktop\\LTW_CNTT1-K64\\tvt_231230930_de01\\tvt_231230930_de01\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "tvt_231230930_de01\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:57:45.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

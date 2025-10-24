@@ -1,0 +1,81 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = tvt_231230930_de01
+build_property.RootNamespace = tvt_231230930_de01
+build_property.ProjectDir = C:\Users\1\OneDrive\Desktop\LTW_CNTT1-K64\tvt_231230930_de01\tvt_231230930_de01\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\1\OneDrive\Desktop\LTW_CNTT1-K64\tvt_231230930_de01\tvt_231230930_de01
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtComputers/TvtCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0Q29tcHV0ZXJzXFR2dENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtComputers/TvtDelete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0Q29tcHV0ZXJzXFR2dERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtComputers/TvtDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0Q29tcHV0ZXJzXFR2dERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtComputers/TvtEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0Q29tcHV0ZXJzXFR2dEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtComputers/TvtIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0Q29tcHV0ZXJzXFR2dEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtHome/TvtContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0SG9tZVxUdnRDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtHome/TvtIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0SG9tZVxUdnRJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/TvtHome/TvtPrivacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHZ0SG9tZVxUdnRQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/1/OneDrive/Desktop/LTW_CNTT1-K64/tvt_231230930_de01/tvt_231230930_de01/Views/Shared/_tvtLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF90dnRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-xk54byi1aw
